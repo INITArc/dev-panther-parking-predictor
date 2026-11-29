@@ -8,6 +8,8 @@ An INIT Studio project at INIT at FIU. Its page on INIT: https://dev.init.plus/b
 ## Team
 
 - Luis Ahumada ([@LuisAhumadaMartens](https://github.com/LuisAhumadaMartens)), lead
+- Maria Lopez
+- Diego Hernandez
 
 This repository is kept in INIT Arc so the work is not lost. The team owns what it writes here; the terms are in [LICENSE](LICENSE).
 <!-- init-arc:end -->
